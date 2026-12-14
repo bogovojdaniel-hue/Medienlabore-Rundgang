@@ -4,6 +4,7 @@
     set -e
     mkdir -p public/tours/gina public/tours/emil public/tours/maclab public/tours/greenscreen public/tours/poddi
     cp Medienlabore.html public/index.html
+    cp -r img robots.txt sitemap.xml llms.txt public/
     unzip -oq GINA-Rundgang.zip -d public/tours/gina
     unzip -oq EMIL-Rundgang.zip -d public/tours/emil
     unzip -oq MacLab-Rundgang.zip -d public/tours/maclab

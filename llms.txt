@@ -1,0 +1,17 @@
+# Die Medienlabore der DHBW Mannheim
+
+> Interaktive 360-Grad-Rundgänge durch fünf Medienlabore der Dualen Hochschule Baden-Württemberg (DHBW) Mannheim. Studierende und ihre dualen Partner können die Räume und ihre Ausstattung vorab virtuell erkunden. Ein Studierendenprojekt von MMK26 (Daniel Bogovoj und Anna Maria Lorenz).
+
+Adresse: DHBW Mannheim, Coblitzallee 1-9, 68163 Mannheim. Sprache der Seite: Deutsch.
+
+## Die fünf Medienlabore
+
+- [GINA – Videostudio](https://medienlaborgina.netlify.app/): "Greenscreen Innovation & Applications". Studio für professionelle Video-Produktionen und Livestreams, mit vielen virtuellen 3D-Studios; Bilder, Videos und Präsentationen lassen sich live einspielen.
+- [EMIL – Event Management Innovation Lab](https://medienlaboremil.netlify.app/): 77 m² mit Haupt- und Nebenbühne, Greenscreen- und Projektionsflächen, Licht, Mikrofonen und Kameras.
+- [Greenscreen – Produktionsstudio](https://medienlaborgreenscreen.netlify.app/): Raum und Technik für Foto- und Videoprojekte vor beliebigen virtuellen Hintergründen.
+- [MacLab](https://medienlabormaclab.netlify.app/): rund 30 Arbeitsplätze mit Mac mini und Apple Studio Display, für Vorlesungen und freies Projektarbeiten.
+- [Poddi – Podcastraum](https://medienlaborpoddi.netlify.app/): schallisolierte Kapsel mit Mikrofonen und Mischpult für Podcast-Aufnahmen, auch für interaktive Vorlesungen nutzbar.
+
+## Seiten
+
+- [Startseite mit allen Rundgängen](https://medienmacher-dhbw-mannheim.de/)
