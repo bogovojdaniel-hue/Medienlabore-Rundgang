@@ -8,31 +8,31 @@ Interaktive 360-Grad-Rundgänge durch fünf Medienlabore der DHBW Mannheim (Cobl
 
 Studio für professionelle Video-Produktionen und Livestreams. Bilder, Videos oder Präsentationen lassen sich live einspielen; eine große Auswahl virtueller 3D-Studios lässt sich an jede Produktion anpassen.
 
-360°-Rundgang: https://medienlaborgina.netlify.app/
+360°-Rundgang: https://medienmacher-dhbw-mannheim.de/rundgang/gina/
 
 ### EMIL – Event Management Innovation Lab
 
 77 m² mit Haupt- und Nebenbühne, Greenscreen- und Projektionsflächen, Licht, Mikrofonen und Kameras für Event-Projekte.
 
-360°-Rundgang: https://medienlaboremil.netlify.app/
+360°-Rundgang: https://medienmacher-dhbw-mannheim.de/rundgang/emil/
 
 ### Greenscreen – Produktionsstudio für Foto und Video
 
 Raum und Technik für Foto- und Videoprojekte vor beliebigen virtuellen Hintergründen, etwa Fernsehstudio, Klassenzimmer oder Strand.
 
-360°-Rundgang: https://medienlaborgreenscreen.netlify.app/
+360°-Rundgang: https://medienmacher-dhbw-mannheim.de/rundgang/greenscreen/
 
 ### MacLab – Rechnerraum mit ca. 30 Mac-Arbeitsplätzen
 
 Rund 30 Arbeitsplätze mit Mac mini und Apple Studio Display. Für Vorlesungen und zum freien Arbeiten an Projekten.
 
-360°-Rundgang: https://medienlabormaclab.netlify.app/
+360°-Rundgang: https://medienmacher-dhbw-mannheim.de/rundgang/maclab/
 
 ### Poddi – Podcastraum
 
 Schallisolierte Kapsel mit Mikrofonen, Mischpult und Sitzplätzen für Podcast-Aufnahmen; auch für interaktive und agile Vorlesungen.
 
-360°-Rundgang: https://medienlaborpoddi.netlify.app/
+360°-Rundgang: https://medienmacher-dhbw-mannheim.de/rundgang/poddi/
 
 ## Weitere Seiten
 
