@@ -15,3 +15,7 @@ Adresse: DHBW Mannheim, Coblitzallee 1-9, 68163 Mannheim. Sprache der Seite: Deu
 ## Seiten
 
 - [Startseite mit allen Rundgängen](https://medienmacher-dhbw-mannheim.de/)
+- [Startseite als Markdown](https://medienmacher-dhbw-mannheim.de/index.md)
+- [Über das Projekt](https://medienmacher-dhbw-mannheim.de/ueber.html)
+- [Kontakt](https://medienmacher-dhbw-mannheim.de/kontakt.html)
+- [Impressum](https://medienmacher-dhbw-mannheim.de/impressum.html)
