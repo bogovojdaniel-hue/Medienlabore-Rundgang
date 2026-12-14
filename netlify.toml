@@ -1,6 +1,7 @@
 
 [build]
   command = """
+    set -e
     mkdir -p public/tours/gina public/tours/emil public/tours/maclab public/tours/greenscreen public/tours/poddi
     cp Medienlabore.html public/index.html
     unzip -oq GINA-Rundgang.zip -d public/tours/gina
